@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlywayMap</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>FlywayMap</h1><span class="sub">Bird migration routes mined from GPS tracks</span></header>
+<main>
+  <aside>
+    <section>
+      <h2>Find a species</h2>
+      <input id="search" list="species-list" placeholder="Type a species name" autocomplete="off">
+      <datalist id="species-list"></datalist>
+      <label>Month <output id="month-out">All year</output></label>
+      <input id="month" type="range" min="0" max="12" value="0">
+      <div id="layers">
+        <label><input type="checkbox" id="show-routes" checked> Routes</label>
+        <label><input type="checkbox" id="show-hot" checked> Stopovers</label>
+      </div>
+      <div id="timing"></div>
+    </section>
+    <section>
+      <h2>Birds around me</h2>
+      <p class="hint">Click the map or use your location, then pick a date.</p>
+      <input id="date" type="date">
+      <button id="locate" type="button">Use my location</button>
+      <ol id="nearme"></ol>
+    </section>
+    <p class="note" id="note"></p>
+  </aside>
+  <div id="map" role="application" aria-label="Migration map"></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="nearme.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

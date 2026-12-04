@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FlywayMap"
+version: 0.1.0
+date-released: 2026-11-23
+license: MIT
+authors:
+  - name: "FlywayMap contributors"   # TODO: replace with the team's real names
+repository-code: "https://github.com/YOUR-ORG/flywaymap"   # TODO: set after publishing
+abstract: "Mining GPS bird-tracking data for migration routes, stopovers, timing and a birds-around-me lookup."

@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest
+playwright   # then: playwright install chromium   (only for tests/test_web_dom.py; skipped if missing)

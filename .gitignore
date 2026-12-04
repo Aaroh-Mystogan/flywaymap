@@ -1,0 +1,17 @@
+# big / downloaded data stays local
+movebank_repo/
+top500_gbif/
+clean/
+report/
+lbbg_juvenile/
+medgull_antwerpen/
+white_stork_argos/
+*.csv.gz
+site/data/
+site/data.js
+site/tracks.js
+site/centroids.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flywaymap"
+version = "0.1.0"
+description = "Mine GPS bird-tracking data for migration routes, stopovers, timing and a 'birds around me' lookup."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy", "pandas>=2.0", "scipy", "scikit-learn"]
+
+[project.optional-dependencies]
+dev = ["pytest", "playwright"]
+extras = ["hmmlearn", "ruptures", "cdsapi", "xarray", "netCDF4"]
+
+[project.scripts]
+flywaymap = "flywaymap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+# Core. Versions below are the ones the test suite was last run with (Python 3.13).
+# Lower bounds are untested guesses; please open an issue if an older version works or fails.
+numpy>=1.26      # tested 2.5.3
+pandas>=2.0      # tested 3.0.5
+scipy>=1.11      # tested 1.18.1
+scikit-learn>=1.3  # tested 1.9.1

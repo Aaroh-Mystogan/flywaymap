@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+.env
+*.nc
+*.grib
+# raw GPS data: do not publish (licence terms of the data owners, sensitive locations)
+data/raw/*
+!data/raw/README.md
+# generated outputs
+data/processed/*
+!data/processed/.gitkeep
+web/data/flyway.json
